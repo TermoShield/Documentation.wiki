@@ -27,9 +27,9 @@ We design a 3D visualization of our thermo-shield using the Fusion 360 cloud-bas
 
 ### Circuit design
 The circuit schematics has been designed in the DIPTrace CAD software. You may download the circuit schematics for ThermoMetric shield the  from link below.
-```
+
 circuit schematics to [download here](https://github.com/TermoShield/Elektro/blob/master/ThermoShield_v2.dch)
-```
+
 The power circuitry is powered by a metal-oxide semiconductor field-effect transistor (MOSFET) BTS117 connected to the PWM capable D3 pin of the Arduino. A parrarel resistor R5 protects the Peltier plate - thermoelectric sink (TES1-XXXXXX) in transients, while a resistor R6 parallel to ground ensures that floating electrical states do not cause the heater to turn off accidentally.
 
 Normal temperatures used to melt plastics in 3D printing are over 200°C and may reach as high as 245°C for polycarbonate filaments. To make the experiment safer for general classroom use, the maximal temperature of the heating block TF70 is limited by an adjustable voltage regulator, which takes the external 12V input through PJ002A jack.
