@@ -8,7 +8,7 @@
 + [List of components](https://github.com/TermoShield/Documentation#list-of-components)
 + [Credits](https://github.com/TermoShield/Documentation#credits)
 
-## Thermo-Shield
+## Terminator T-800 shield
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1") 
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1") 
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1") 
