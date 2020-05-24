@@ -53,11 +53,11 @@ The exact component specification and required quantities are given next.
 | [Napájací adaptér sieťový 12V 2500mA](https://www.gme.sk/napajeci-adapter-sitovy-12v-2500ma-5-5-2-1mm-b-vigan) | 9.80€ | 1x |
 | [Tranzistor riadený poľom BTS117](https://www.gme.sk/unipolarni-tranzistor-bts117-to220) | 2.21€ | 3x |
 | [Pojistka trubičková GL1.2,5A/E](https://www.gme.sk/pojistka-trubickova-gl1-2-5a-e?fbclid=IwAR26pUEECM1JgIv6eXmfsC3xKBfPMm5lMTgnZXRuTRgRJyvqPDXqCdsb1Dk) | 0.11€ | 1x |
-| DS18B20 - číslicový teplomer* | 1.61€ | 1x |
-| MCP9808-E/MS* | 1.09€ | 1x |
-| TMP36GT9Z - snímač teploty* | 1.38€ | 1x |
-| Rezistor ROYAL OHM 0805S8J0103T5E* | 0.0014€ | 7x |
-| Rezistor ERA8AEB1650V* | 0.12€ | 3x |
+| [DS18B20 - číslicový teplomer](https://www.gme.sk/ds18b20) | 1.61€ | 1x |
+| [MCP9808-E/MS](https://www.distrelec.sk/sk/snimac-teploty-microchip-mcp9808-ms/p/17336047) | 1.09€ | 1x |
+| [TMP36GT9Z - snímač teploty](https://www.gme.sk/tmp36gt9z) | 1.38€ | 1x |
+| [Rezistor ROYAL OHM 0805S8J0103T5E](https://www.tme.eu/sk/details/smd0805-10k/rezistory-smd-0805/royal-ohm/0805s8j0103t5e/) | 0.0014€ | 7x |
+| [Rezistor ERA8AEB1650V](https://cz.farnell.com/panasonic/era8aeb1650v/res-165r-0-1-0-25w-1206-thin-film/dp/2094951) | 0.12€ | 3x |
 | PCB* | 0.10€ | 1x |
 | Capacitor 0.1 uF* | 0.02€ | 2x |
 | Capacitor 1 uF* | 0.05€ | 1x |
