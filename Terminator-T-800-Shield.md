@@ -45,15 +45,14 @@ The exact component specification and required quantities are given next.
 
 | Component     | Price         | Quantity |
 | ------------- |:-------------:| -----:|     
-| Peltierov článok TES1-127021* | 11.93€ | 1x |   
-| Chladič V4330K* | 1.77€      |   3x |    
-| Ventilátor MF35101V1-10000-A99* | 4.69€      |    2x |   
-| Teplovodivá pasta SIL.SE307* | 2.72€ | 1x |
-| Vykurovacie teleso TF70 12V/10W* | 14.99€ | 1x |
-| Napájací adaptér sieťový 12V 2500mA* | 9.80€ | 1x |
-| Tranzistor riadený poľom BTS117* | 2.21€ | 3x |
-| Pojistka trubičková GL1.2,5A/E* | 0.11€ | 1x |
-| MLX90614 ESF infra sensor* | 12.71€ | 1x |
+| [Peltierov článok TES1-127021](https://www.conrad.sk/peltierov-clanok-tru-components-tes1-127021-15-4-v-dc-2-1-a-18-1-w.k1569028) | 11.93€ | 1x |   
+| [Chladič V4330K](https://www.gme.sk/v4330k) | 1.77€      |   3x |    
+| [Ventilátor MF35101V1-10000-A99](https://www.gme.sk/mf35101v1-10000-a99) | 4.69€      |    2x |   
+| [Teplovodivá pasta SIL.SE307](https://www.gme.sk/teplovodiva-pasta-sil-se307-white-5g) | 2.72€ | 1x |
+| [Vykurovacie teleso TF70 12V/20W](https://www.hudiny.sk/12v-20w-mini-ploche-vyhrevne-teleso-26x38mm.html) | 14.99€ | 1x |
+| [Napájací adaptér sieťový 12V 2500mA](https://www.gme.sk/napajeci-adapter-sitovy-12v-2500ma-5-5-2-1mm-b-vigan) | 9.80€ | 1x |
+| [Tranzistor riadený poľom BTS117](https://www.gme.sk/unipolarni-tranzistor-bts117-to220) | 2.21€ | 3x |
+| [Pojistka trubičková GL1.2,5A/E](https://www.gme.sk/pojistka-trubickova-gl1-2-5a-e?fbclid=IwAR26pUEECM1JgIv6eXmfsC3xKBfPMm5lMTgnZXRuTRgRJyvqPDXqCdsb1Dk) | 0.11€ | 1x |
 | DS18B20 - číslicový teplomer* | 1.61€ | 1x |
 | MCP9808-E/MS* | 1.09€ | 1x |
 | TMP36GT9Z - snímač teploty* | 1.38€ | 1x |
