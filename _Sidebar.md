@@ -7,9 +7,8 @@
 + [MotoShield](https://github.com/gergelytakacs/AutomationShield/wiki/MotoShield)
 + [FloatShield](https://github.com/gergelytakacs/AutomationShield/wiki/FloatShield)
 
-## Publications
-* [Publications][publications]
-* [BiBTeX][bibtex]
-
 ## Terms
-* [License][license]
+* [License][https://creativecommons.org/licenses/by-nc/4.0/]
+
+## Funding
+* [Acknowledgement][https://github.com/gergelytakacs/AutomationShield/wiki/Funding]
