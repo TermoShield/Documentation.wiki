@@ -1,5 +1,5 @@
 # Documentation
-
+![a](https://github.com/gergelytakacs/AutomationShield/wiki/fig/hIZOfO8.png)
 ### Contents
 + [About ThermoMetric Shield](https://github.com/TermoShield/Documentation#about-the-thermo-shield)
 + [3D shield casing](https://github.com/TermoShield/Documentation#3d-shield-casing)
